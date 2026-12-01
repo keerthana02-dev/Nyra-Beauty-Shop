@@ -44,7 +44,8 @@ The website promotes fashion products such as dresses, bags, shoes, jewellery an
 - Light Pink
 
 ## Project Screenshots
-Add your Figma design screenshots here.
+<img width="1600" height="672" alt="image" src="https://github.com/user-attachments/assets/9eb2d276-120e-4c2b-b039-86b854cb8af0" />
+
 
 
 
@@ -55,8 +56,8 @@ This project was designed using [Figma](https://www.figma.com/).
 The main purpose of this project is to learn basic UI/UX design concepts, understand website layouts, and improve creativity using Figma.
 
 ## Created By
-Keerthana
+Keerthana E
 
-**Project Name:** Nyraa Beauty Shop
+**Project Name:** Nyraa Beauty Shop - Login page
 
 
